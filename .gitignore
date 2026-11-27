@@ -1,0 +1,3 @@
+*.o
+mandel.elf
+mandel.bin
